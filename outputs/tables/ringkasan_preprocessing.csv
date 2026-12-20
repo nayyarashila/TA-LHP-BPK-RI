@@ -1,0 +1,5 @@
+korpus,opsi,dokumen,lhp,kata_embedding_median,kata_embedding_maks,token_bow_median,token_bow_min,unigram_sebelum_saring,unigram_sesudah_saring,bigram_sesudah_saring,kalimat_sinyal_median
+A,opsi1,188,52,150,150,69,28,2097,573,397,0
+A,opsi4,188,52,351,523,159,73,3398,1013,936,8
+AB,opsi1,248,63,150,150,69,29,2481,689,525,0
+AB,opsi4,248,63,353,523,163,73,4050,1225,1304,8

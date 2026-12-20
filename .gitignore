@@ -1,0 +1,21 @@
+# Data mentah (LHP asli) tidak masuk repositori
+data/raw_pdf/
+# Embedding, model, cache
+*.npy
+outputs/models/
+.cache/
+huggingface/
+.hf_cache/
+# Lingkungan dan rahasia
+.venv/
+.env
+__pycache__/
+*.pyc
+# Log sementara
+outputs/tables/_log_*.txt
+# Berkas kunci Excel
+~$*
+
+*.log
+# Log sementara yang dipindahkan ke arsip
+arsip/**/_log_*.txt

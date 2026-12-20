@@ -1,0 +1,9 @@
+# Baris yang lolos deteksi otomatis header halaman tetapi sebenarnya isi tabel/teks badan temuan.
+# Diperiksa manual 26-11-2026. Satu baris = satu prefiks (tanpa nomor di akhir). Baris ini TIDAK dihapus.
+elektronik sektoral dan lokal yang diuji petik diketahui terdapat sebanyak
+34.01.020.007.002.04xx-0 Giripeni
+Kontrak ATS Tahun 2
+Menunggak pada Tahun 2
+• Pelaporan Semesteran dan Tahunan disampaikan
+1/04/2022 INDONESIA TERKONEKSI" pada tanggal
+b. Memiliki pengalaman kerja minimal

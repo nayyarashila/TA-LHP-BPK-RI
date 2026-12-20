@@ -1,0 +1,25 @@
+# Python 3.13.2 (venv: .venv). Semua paket terpasang dan lolos uji impor (26-11-2026).
+# torch versi CPU dipasang dulu dari indeks khusus:
+#   .venv\Scripts\python -m pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+#   .venv\Scripts\python -m pip install -r requirements.txt
+
+# Ekstraksi & data
+pandas==3.1.1
+pdfplumber==0.11.11
+pdfminer.six==20260107
+pypdfium2==5.15.2
+openpyxl==3.1.5
+
+# Pemodelan
+torch==2.15.0
+transformers==5.24.1
+sentence-transformers==6.3.0
+bertopic==0.17.4
+umap-learn==0.6.0
+hdbscan==0.8.44
+gensim==4.4.0
+scikit-learn==1.9.1
+numpy==2.5.5
+scipy==1.18.1
+Sastrawi==1.0.1
+matplotlib==3.11.2

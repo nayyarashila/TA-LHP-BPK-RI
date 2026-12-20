@@ -1,0 +1,61 @@
+sesi,uji,id_dokumen,urutan,panjang_isi,n_populasi
+S01,triase,A.1.006.DTT_Pertanahan_KemenATRBPN_2022,7,48777,404
+S01,triase,A.1.006.DTT_Pertanahan_KemenATRBPN_2022,8,23291,404
+S01,triase,A.1.006_KIN_Pengelolaan IPFR dan ISR_Kemenkomdigi_2025,3,43427,404
+S01,triase,A.1.006_KIN_Pengelolaan IPFR dan ISR_Kemenkomdigi_2025,4,6838,404
+S01,triase,"A.1.033_KIN_Pilkada_KPU Kab. Tabanan, Kab. Bangli_2019-2021",5,5122,404
+S01,triase,A.1.040_KIN_Pengelolaan PNBP_BRIN_2023,4,33310,404
+S01,triase,A.1.040_KIN_Pengelolaan PNBP_BRIN_2023,11,24230,404
+S02,triase,A.1.060_DTT_Pengusahaan Jalan Tol_Kementerian PU_2025,3,28132,404
+S02,triase,A.1.071_DTT_Tertib Niaga Bappebti_Kemendag_2025,4,37497,404
+S02,triase,A.2.125_DTT_Operasional BPBD_Maluku dan Maluku Utara_ 2020-2021,11,13425,404
+S02,triase,A.2.165.Kin_Pengelolaan PBB P2_Kab. Kulon Progo_2023,3,7662,404
+S02,triase,A.2.165.Kin_Pengelolaan PBB P2_Kab. Kulon Progo_2023,5,16298,404
+S02,triase,A.2.178_DTT_PAD_Kab Lumajang_2023,4,12413,404
+S02,triase,A.2.178_DTT_PAD_Kab Lumajang_2023,11,11704,404
+S02,triase,A.3.001_DTT_Subsidi_CBP_Bulog_TA 2020,7,12939,404
+S02,triase,A.3.002_DTT_Belanja_AP I_2020,20,18149,404
+S02,triase,A.3.008_Kin_ Pengusahaan Bisnis Jalan Tol_PT Jasa Marga_2025,6,15448,404
+S02,triase,A.3.008_Kin_ Pengusahaan Bisnis Jalan Tol_PT Jasa Marga_2025,9,8421,404
+S02,triase,A.3.012_Kin_Jasa Pendukung Kebandarudaraan_PT IAS_2025_,16,13172,404
+S03,triase,A.3.016_KIN_Efektivitas Perizinan_SKK Migas_TA 2018-2020,30,6453,404
+S03,triase,A.3.019_DTT_Pendapatan Belanja Aset_Universitas Indonesia_2023,11,16828,404
+S03,triase,A.3.026_KIN_Pelaksanaan Fungsi Penjaminan Simpanan Nasabah_LPS_2024,1,8849,404
+S03,triase,A.3.028_KIN_Efektivitas Pengelolaan Sumber Daya_OJK_2025,4,25031,404
+S03,triase,A.4.010.KP_KIN_Sinkronisasi Sistem Informasi_Kemenko Pangan_2025,6,34783,404
+S03,triase,A.4.A.002_KIN_Kemandirian Fiskal_Kemendagri_2019-2021,9,19657,404
+S03,triase,A.4.PN4.011_KIN_Mal Pelayanan Publik_Kota Banda Aceh_2023,2,14768,404
+S03,triase,A2.061 DTT_Operasional_RSUD Palembang Bari_2024,7,7401,404
+S03,triase,A2.061 DTT_Operasional_RSUD Palembang Bari_2024,16,4855,404
+S03,triase,A2.076 DTT_Operasional_RSUD Junjung Besaoh Kab. Bangka Selatan_2024,8,19640,404
+S03,triase,A2.076 DTT_Operasional_RSUD Junjung Besaoh Kab. Bangka Selatan_2024,10,7483,404
+S04,ulang,A.1.002_DTT_Belanja_Kemenkominfo_2021,9,17805,1024
+S04,ulang,A.1.006_KIN_efektivitas penetapan Kebutuhan ASN_BKN_2019 sd. semester I 2021,3,9726,1024
+S04,ulang,A.1.006_LK_KemenKomdigi_2025,2,27517,1024
+S04,ulang,A.1.006_LK_KemenKomdigi_2025,9,17751,1024
+S04,ulang,A.1.006_LK_KemenKomdigi_2025,13,28548,1024
+S04,ulang,A.1.063_DTT_Pengelolaan Katalog Elektronik_LKPP Barjas_2023,2,24241,1024
+S04,ulang,A.1.066_KIN_Pengelolaan Lahan dan Pelabuhan_BP Batam_2025,1,15596,1024
+S04,ulang,A.1.066_KIN_Pengelolaan Lahan dan Pelabuhan_BP Batam_2025,3,24893,1024
+S04,ulang,A.1.066_KIN_Pengelolaan Lahan dan Pelabuhan_BP Batam_2025,10,31793,1024
+S05,ulang,A.1.071_DTT_Tertib Niaga Bappebti_Kemendag_2025,8,21910,1024
+S05,ulang,A.1.142_DTT_PengelolaanKeluarMasukBarang_DJBC_2025,5,16519,1024
+S05,ulang,A.2.119_DTT_Belanja_Prov. DKI Jakarta_2025,4,29040,1024
+S05,ulang,A.2.165.Kin_Pengelolaan PBB P2_Kab. Kulon Progo_2023,6,11991,1024
+S05,ulang,A.2.178_DTT_PAD_Kab Lumajang_2023,7,5176,1024
+S05,ulang,A.3.003_DTT_Subsidi BBM dan LPG 3 Kg_Pertamina dan AKR_TA 2020,23,5673,1024
+S05,ulang,A.3.005_DTT_Subsidi Listrik_PLN_TA 2020,1,6079,1024
+S05,ulang,A.3.005_DTT_Subsidi Listrik_PLN_TA 2020,8,13074,1024
+S05,ulang,A.3.006_Kin_Pengusahaan Jalan Tol_PT Hutama Karya_2025,2,25701,1024
+S05,ulang,A.3.006_Kin_Pengusahaan Jalan Tol_PT Hutama Karya_2025,8,25942,1024
+S05,ulang,A.3.009_DTT_PSO Angkutan Kereta Api_PT KAI_2025,4,27298,1024
+S06,ulang,A.3.011_Kin_Pelayanan Jasa Kebandarudaraan_PT API_2025,20,28086,1024
+S06,ulang,A.3.016_KIN_Efektivitas Perizinan_SKK Migas_TA 2018-2020,15,17065,1024
+S06,ulang,A.3.016_KIN_Efektivitas Perizinan_SKK Migas_TA 2018-2020,21,7958,1024
+S06,ulang,A.4.010.KP_KIN_Sinkronisasi Sistem Informasi_Kemenko Pangan_2025,8,39589,1024
+S06,ulang,A.4.058.PM_KIN_Penyelenggaraan PDDikti_Kemendiktisaintek_2025,1,39878,1024
+S06,ulang,A.4.A.012_Kin_Kependudukan dan Pertanian_BPS_2021,5,23766,1024
+S06,ulang,A.4.PN4.012_KIN_Penyelenggaraan MPP_Kota Tebing Tinggi_2023,1,26001,1024
+S06,ulang,A.4.PN4.012_KIN_Penyelenggaraan MPP_Kota Tebing Tinggi_2023,6,9070,1024
+S07,ulang,A.4.PN4.012_KIN_Penyelenggaraan MPP_Kota Tebing Tinggi_2023,7,18236,1024
+S07,ulang,A1.068 KIN_Inaportnet Kemenhub_2024,9,14893,1024

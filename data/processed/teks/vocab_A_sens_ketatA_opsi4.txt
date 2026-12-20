@@ -1,0 +1,1357 @@
+acu
+adapun
+admin
+administrasi
+administratif
+adu
+ahli
+ajar
+aju
+aju klaim
+akademik
+akhir
+akomodasi
+akses
+akses aplikasi
+akses data
+akses internet
+akses layan
+akses sah
+aksi
+aktif
+aktivitas
+aku
+akun
+akuntabel
+akuntabilitas
+akuntansi
+akurasi
+akurasi data
+akurat
+akurat mutakhir
+alam
+alamat
+alami
+alami kendala
+alami lambat
+alas
+alat
+alih
+alir
+alokasi
+alokasi anggar
+alur
+aman
+aman data
+aman sistem
+amanat
+ambil
+ambil bijak
+analis
+analisis
+analisis butuh
+analisis data
+ancam
+and
+andal
+anggar
+anggar belanja
+anggota
+anomali
+antar
+antar aplikasi
+antar sistem
+antar unit
+antisipasi
+apa
+apabila
+aparatur
+api
+api gateway
+aplikasi
+aplikasi akses
+aplikasi andal
+aplikasi aplikasi
+aplikasi basis
+aplikasi beri
+aplikasi butuh
+aplikasi data
+aplikasi dukung
+aplikasi informasi
+aplikasi integrasi
+aplikasi jenis
+aplikasi kelola
+aplikasi kembang
+aplikasi khusus
+aplikasi lapor
+aplikasi layan
+aplikasi manfaat
+aplikasi milik
+aplikasi mobile
+aplikasi monitoring
+aplikasi online
+aplikasi pihak
+aplikasi risiko
+aplikasi simrs
+aplikasi sistem
+aplikasi tetap
+aplikasi tingkat
+application
+approach
+arah
+arah kembang
+area
+arsitektur
+arti
+asal
+asesmen
+aset
+asisten
+asisten deputi
+asli
+aspek
+audit
+autentikasi
+availability
+awal
+awas
+awas integrasi
+awas kendali
+awas selenggara
+awat
+backup
+backup data
+badan
+bagaimana
+bagaimana ubah
+bahan
+baharu
+bahas
+baik
+baik aplikasi
+baik data
+baik perangkat
+baik selenggara
+baik sistem
+baku
+balik
+banding
+banding data
+bandwidth
+bangun
+bangun aplikasi
+bangun kembang
+bank
+bantu
+barang
+barang jasa
+barat
+baru
+based
+basis
+basis data
+basis elektronik
+basis risiko
+basis ti
+basis web
+basisdata
+basisdata aplikasi
+batam
+batas
+batas akses
+batas data
+batas waktu
+bayar
+bayar bayar
+bayar pajak
+beban
+beda
+beda data
+belanja
+belanja modal
+beli
+benar
+bencana
+bendahara
+bendahara terima
+bentuk
+beri
+beri layan
+beri manfaat
+beri mudah
+berkas
+berkas klaim
+besar
+biaya
+biaya operasional
+bidang
+bidang kelola
+bidang layan
+bidang sdm
+bidang tata
+bidang ti
+bijak
+bijak prosedur
+bill
+billing
+bina
+bina awas
+biro
+bisnis
+bisnis aplikasi
+blokir
+bocor
+bocor data
+bpjs
+buah
+buat
+buka
+bukan
+bukti
+business
+butuh
+butuh data
+butuh dukung
+butuh waktu
+cabang
+cabut
+cadang
+cadang data
+cakup
+calon
+cantum
+capa
+capa tuju
+capai
+capai potensi
+capai tuju
+cara
+cari
+catat
+cegah
+cepat
+cepat layan
+cepat proses
+cepat tepat
+cermat
+cermat awas
+cetak
+coba
+cukup
+daerah
+daerah susun
+daftar
+daftar data
+dagang
+dampak
+dampak ganggu
+dampak negatif
+dana
+darurat
+dashboard
+data
+data adu
+data akurat
+data ambil
+data aplikasi
+data data
+data dokumen
+data duduk
+data dukung
+data hubung
+data informasi
+data kelola
+data kepala
+data kode
+data koordinasi
+data kualitas
+data kumpul
+data laksana
+data layan
+data lintas
+data manual
+data menteri
+data monitoring
+data pasien
+data pribadi
+data proses
+data rencana
+data sebar
+data sedia
+data seluruh
+data semua
+data sifat
+data simpan
+data sistem
+data standar
+data susun
+data tampil
+data terima
+data tetap
+data transaksi
+data ubah
+data verifikasi
+data wajib
+daya
+definisi
+dekat
+denda
+denda lambat
+depan
+deputi
+deputi bidang
+desain
+deskripsi
+detail
+deteksi
+development
+dewan
+dewan awas
+didik
+didik latih
+digital
+digitalisasi
+diinput
+diklat
+dinas
+direksi
+direktorat
+direktur
+direktur jenderal
+direktur rsud
+direktur uang
+diri
+diri aplikasi
+dirjen
+distribusi
+ditindaklanjuti
+ditjen
+dokter
+dokumen
+dokumentasi
+domain
+dorong
+down
+downtime
+dpmptsp
+draft
+duduk
+duga
+dukung
+dukung ambil
+dukung aplikasi
+dukung capai
+dukung kelola
+dukung laksana
+dukung layan
+dukung operasional
+dukung proses
+dukung selenggara
+dukung sistem
+duplikasi
+durasi
+edukasi
+efektif
+efektif efisien
+efektivitas
+efisien
+efisiensi
+ekonomi
+eksternal
+elektronik
+email
+enkripsi
+entitas
+error
+evaluasi
+evaluasi implementasi
+evaluasi kala
+evaluasi kelola
+evaluasi kepala
+evaluasi laksana
+excel
+faktor
+faktor lambat
+farmasi
+fasilitas
+field
+final
+firewall
+fisik
+fitur
+fitur aplikasi
+fokus
+format
+fragmentasi
+fungsi
+fungsi aplikasi
+fungsi layan
+fungsi selenggara
+fungsional
+gabung
+gagal
+gagal kirim
+ganggu
+ganggu gagal
+ganggu layan
+ganggu operasional
+ganggu sistem
+ganti
+gantung
+gateway
+gedung
+giat
+giat belanja
+giat evaluasi
+giat operasional
+giat pantau
+go
+group
+hadap
+hak
+hak akses
+hak wajib
+halang
+hambat
+hapus
+harap
+harap tingkat
+harga
+harmonisasi
+helpdesk
+henti
+hidup
+hilang
+hilang data
+hilang rusa
+hindar
+hingga
+hitung
+hotel
+hubung
+hubung jaring
+hukum
+id
+identifikasi
+identifikasi risiko
+identitas
+iec
+implementasi
+implementasi aplikasi
+implementasi sistem
+implementasi tata
+in
+indikasi
+indikator
+indikator kerja
+induk
+informasi
+informasi adu
+informasi aplikasi
+informasi capai
+informasi data
+informasi dukung
+informasi informasi
+informasi integrasi
+informasi kelola
+informasi layan
+informasi manajemen
+informasi penting
+informasi unit
+informatif
+infrastruktur
+inisiatif
+inkonsistensi
+inovasi
+input
+input data
+insiden
+instalasi
+instansi
+instrumen
+integrasi
+integrasi aplikasi
+integrasi data
+integrasi interoperabilitas
+integrasi layan
+integrasi proses
+integrasi rencana
+integrasi sistem
+integritas
+integritas data
+internal
+internet
+interoperabilitas
+interoperabilitas data
+investasi
+isi
+isi data
+iso
+iso iec
+it
+izin
+izin usaha
+jabat
+jabat fungsional
+jadwal
+jaga
+jaga layan
+jakarta
+jalan
+jalan baik
+jam
+jamin
+jamin keamanan
+jangka
+jangka waktu
+janji
+janji kerja
+jaring
+jaring internet
+jasa
+jauh
+jawa
+jawab
+jenderal
+jenis
+jenis layan
+jenjang
+jkn
+jual
+juknis
+kabupaten
+kaji
+kala
+kalender
+kali
+kanal
+kantor
+kantor cabang
+kantor pusat
+kapasitas
+kasir
+kasus
+kategori
+keamanan
+keamanan aplikasi
+keamanan data
+keamanan informasi
+keamanan integritas
+keamanan siber
+keamanan spbe
+kece
+kecil
+kelas
+kelola
+kelola adu
+kelola aplikasi
+kelola data
+kelola informasi
+kelola infrastruktur
+kelola it
+kelola kepala
+kelola layan
+kelola risiko
+kelola sistem
+kelola ti
+kelola tugas
+kelola uang
+kelompok
+keluar
+keluh
+kembang
+kembang aplikasi
+kembang fitur
+kembang sistem
+kembang ti
+kemenkeu
+kemudian
+kena
+kena sanksi
+kendala
+kendali
+kendali awas
+kendali data
+kepala
+kepala bidang
+kepala dinas
+kepala instalasi
+kepala kepala
+kepala seksi
+kerangka
+kerangka kerja
+kerja
+kerja aplikasi
+kerja proses
+kerja sama
+kerja tim
+kerjasama
+kertas
+kesiap
+ketidakakuratan
+ketidakkonsistenan
+ketidakmampuan
+ketidakpastian
+ketidaksesuaian
+ketua
+ketua tim
+khusus
+kirim
+klaim
+klasifikasi
+kode
+kombinasi
+komdigi
+kominfo
+komite
+kompensasi
+kompetensi
+kompleksitas
+komponen
+komprehensif
+komputer
+komunikasi
+koneksi
+konfigurasi
+konfirmasi
+konsisten
+konsistensi
+konsolidasi
+konsumen
+kontrak
+kontrak laksana
+kontrol
+koordinasi
+koordinasi kepala
+koordinator
+kosong
+kota
+kredensial
+kualitas
+kualitas data
+kualitas layan
+kuat
+kuat tata
+kumpul
+kumpul data
+kuota
+laboratorium
+lahan
+laksana
+laksana awas
+laksana evaluasi
+laksana fungsi
+laksana giat
+laksana kerja
+laksana laksana
+laksana lapor
+laksana layan
+laksana manfaat
+laksana program
+laksana proses
+laksana spbe
+laksana tugas
+laksana verifikasi
+lalai
+lama
+lama lapor
+lama masa
+lama proses
+lambat
+lambat implementasi
+lambat proses
+lampau
+lancar
+landas
+langgan
+langgar
+langkah
+langsung
+lantai
+lap
+lapang
+lapor
+lapor uang
+latih
+layak
+layan
+layan aplikasi
+layan basis
+layan beri
+layan capai
+layan informasi
+layan izin
+layan jamin
+layan jaring
+layan kelola
+layan laksana
+layan layan
+layan manfaat
+layan masyarakat
+layan publik
+layan sehat
+layan simpan
+layan sistem
+layan sla
+layan spbe
+layan terbit
+layar
+lemah
+lembaga
+lembaga daerah
+lengkap
+lengkap data
+level
+libat
+lihat
+lindung
+lindung data
+lingkung
+lingkup
+lintas
+liput
+lisensi
+listrik
+lk
+log
+login
+lokasi
+luas
+luas akses
+maintenance
+makan
+maksimal
+mampu
+mana
+management
+manager
+manajemen
+manajemen keamanan
+manajemen layan
+manajemen risiko
+manajemen rumah
+mandiri
+manfaat
+manfaat aplikasi
+manfaat data
+manfaat layan
+manfaat sistem
+manfaat ti
+mang
+mang penting
+manual
+masa
+master
+master plan
+masuk
+masuk sistem
+masyarakat
+masyarakat layan
+media
+medis
+mekanisme
+memang
+memitigasi
+memitigasi risiko
+mengakomodir
+menginput
+menindaklanjuti
+menit
+menteri
+menteri lembaga
+menteri uang
+menu
+meski
+mesti
+meta
+metadata
+metode
+migrasi
+milik
+milik akses
+milik data
+milik fitur
+milik manfaat
+milik sistem
+milik tugas
+milik wenang
+minimal
+minta
+minta data
+minta terang
+mitigasi
+mitigasi risiko
+mitra
+mobile
+modal
+modul
+mohon
+monitor
+monitoring
+monitoring evaluasi
+muat
+mudah
+mudah cepat
+mudah layan
+mula
+mulai
+muncul
+mungkin
+mungut
+mungut pajak
+mutakhir
+mutakhir data
+mutasi
+mutu
+nama
+nasabah
+nasional
+negara
+negatif
+negeri
+neraca
+nik
+non
+nota
+notifikasi
+nya
+obat
+objek
+observasi
+of
+olah
+olah data
+online
+online aplikasi
+operasi
+operasional
+operasional layan
+operator
+optimalisasi
+orang
+organisasi
+organisasi tata
+otomatis
+otomatis sistem
+otorisasi
+output
+p2
+padan
+padu
+paham
+paja
+pajak
+pajak pajak
+pajak wp
+pakai
+pakai data
+pakat
+paling
+paling sedikit
+palsu
+pandu
+panjang
+pantau
+pantau evaluasi
+pasang
+pasien
+password
+patuh
+pedoman
+pedoman teknis
+pegawai
+pelihara
+pemberitahuan
+pemrograman
+pemrosesan
+penandatanganan
+pengaruh
+penginputan
+penginputan data
+penting
+penyalahgunaan
+penyalahgunaan data
+penyebarluasan
+per
+peran
+perangkat
+perangkat jaring
+perangkat komputer
+perangkatkeras
+perangkatlunak
+perata
+perban
+percaya
+performa
+perhati
+perilaku
+periode
+periode tetap
+periodik
+pernah
+persepsi
+personel
+pertanggungjawaban
+peta
+peta jalan
+petik
+pihak
+pihak wenang
+pilih
+pimpin
+pindah
+pisah
+pks
+plan
+platform
+pnbp
+poin
+pokok
+pola
+portal
+potensi
+potensi beda
+potensi hambat
+potensi hilang
+potensi penyalahgunaan
+potensi rugi
+potensi timbul
+potensi tingkat
+potensi turun
+pp
+ppk
+praktik
+prasarana
+presiden
+prestasi
+pribadi
+prinsip
+prioritas
+process
+produk
+produktivitas
+produsen
+profesi
+program
+program giat
+project
+prosedur
+proses
+proses anggar
+proses bisnis
+proses integrasi
+proses izin
+proses layan
+proses selesai
+proses susun
+proses verifikasi
+provinsi
+puas
+publik
+publik basis
+publik layan
+pulih
+pungut
+punya
+punya tugas
+pusat
+pusat daerah
+pusatdata
+pusdatin
+rahasia
+rancang
+rangkai
+rawan
+rawat
+real
+real time
+realisasi
+realtime
+referensi
+registrasi
+regulasi
+regulasi bijak
+rekam
+rekam medis
+rekapitulasi
+rekening
+rekonsiliasi
+rektor
+relatif
+relevan
+rencana
+rencana aksi
+rencana anggar
+rencana awas
+rencana bangun
+rencana butuh
+rencana induk
+rencana laksana
+rencana program
+rencana strategis
+rendah
+renstra
+rentan
+resmi
+respon
+respons
+revisi
+reviu
+riil
+ringkas
+risiko
+risiko dukung
+risiko ganggu
+risiko hilang
+risiko keamanan
+risiko operasional
+risiko penyalahgunaan
+risiko rusa
+risiko serang
+risiko turun
+risk
+riwayat
+roadmap
+rsud
+ruang
+rugi
+rumah
+rumah sakit
+rumus
+rusa
+rusa perangkat
+rutin
+sadar
+sah
+saji
+saji data
+sakit
+sakit simrs
+saldo
+saling
+salur
+sama
+sama sedia
+sambung
+sangat
+sangat penting
+sangkut
+sanksi
+sanksi administratif
+sarana
+sarana prasarana
+sasar
+satker
+sdm
+se
+sebar
+sedia
+sedia data
+sedia informasi
+sedia jasa
+sedia layan
+sedia menu
+sedia sedia
+sedia sistem
+sedikit
+segera
+sehat
+sejak
+sekretariat
+sekretaris
+seksi
+sektor
+selaku
+selalu
+selaras
+selenggara
+selenggara keamanan
+selenggara layan
+selenggara manfaat
+selenggara selenggara
+selenggara sistem
+selesai
+selesai adu
+self
+selisih
+seluruh
+seluruh data
+seluruh giat
+sempat
+sempurna
+semua
+semua data
+sendiri
+sentralisasi
+sepakat
+seragam
+serah
+serang
+sering
+sertifikasi
+sertifikat
+server
+server risiko
+service
+siap
+siber
+sifat
+signifikan
+siklus
+sim
+sim aplikasi
+simpan
+simrs
+simrs rsud
+sinergi
+single
+sinkronisasi
+sipena
+sisa
+sisi
+sistem
+sistem aplikasi
+sistem data
+sistem elektronik
+sistem informasi
+sistem integrasi
+sistem keamanan
+sistem kelola
+sistem layan
+sistem manajemen
+sistem milik
+sistem monitoring
+sistem operasi
+sistem proses
+sistematis
+sistemik
+sk
+sla
+solusi
+solusi aplikasi
+sop
+sosial
+sosialisasi
+spbe
+spbe aplikasi
+spbe kualitas
+spbe menteri
+spbe spbe
+spesifik
+spesifikasi
+spk
+staf
+stakeholder
+standar
+standar keamanan
+standar layan
+status
+storage
+strategi
+strategis
+struktur
+struktur organisasi
+suatu
+suatu sistem
+sub
+subdit
+substansi
+sulit
+sumber
+sumber data
+sumber daya
+support
+survei
+susun
+susun langkah
+susun lapor
+susun pedoman
+susun rencana
+susun tetap
+syarat
+system
+ta
+tagih
+tahap
+tambah
+tampil
+tanda
+tangan
+tangan adu
+tanggung
+tanggung jawab
+tantang
+tanya
+target
+tari
+tarif
+tarif kena
+tarif layan
+tata
+tata cara
+tata kelola
+tawar
+tayang
+tega
+teknis
+teknologi
+telaah
+teliti
+telusur
+tempat
+tenaga
+tenaga ahli
+tengah
+tepat
+tepat waktu
+terang
+terang kepala
+terang pihak
+terap
+terap aplikasi
+terap bijak
+terap kelola
+terap manajemen
+terap sistem
+terap standar
+terbit
+terima
+terima negara
+terima terima
+terinput
+tertib
+terus
+tetap
+tetap aplikasi
+tetap baru
+tetap indikator
+tetap laksana
+tetap pedoman
+tetap rencana
+tetap sanksi
+tetap standar
+tetap tim
+ti
+ti kelola
+ti laksana
+ti ti
+tiada
+tiap
+tik
+tik beri
+tim
+tim kelola
+tim kerja
+tim teknis
+timbang
+timbul
+timbul dampak
+timbul risiko
+time
+tinggal
+tinggi
+tingkat
+tingkat efisiensi
+tingkat kualitas
+tingkat layan
+tingkat mutu
+tingkat risiko
+tingkat transparansi
+tipe
+tipe data
+tolak
+tools
+top
+total
+transaksi
+transformasi
+transparan
+transparan akuntabel
+transparansi
+tuang
+tugas
+tugas laksana
+tugas layan
+tugas tanggung
+tugas tugas
+tuju
+tuju data
+tuju strategis
+tuju terap
+tukar
+tulis
+tumpang
+tunda
+tunggu
+tunjang
+turun
+turun kualitas
+tutup
+uang
+ubah
+ubah data
+ubah ubah
+udara
+uji
+uji coba
+uji petik
+ukur
+ukur efektivitas
+ulang
+umum
+umum daerah
+umum layan
+unggah
+unit
+unit kelola
+unit kerja
+unit laksana
+unsur
+untung
+up
+upa
+upaya
+update
+upt
+urus
+usaha
+user
+usul
+utama
+utuh
+valid
+validasi
+validitas
+vendor
+verifikasi
+verifikasi data
+verifikasi ulang
+verifikator
+versi
+virus
+wajib
+wajib pajak
+waktu
+waktu kerja
+waktu laksana
+waktu lama
+waktu tetap
+walaupun
+wali
+wali kota
+walkthrough
+wawancara
+wawancara kepala
+wawancara staf
+web
+website
+website aplikasi
+wenang
+wewenang
+whitelist
+wilayah
+work
+wp
+wujud
+wujud integrasi
+wujud tata

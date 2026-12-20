@@ -1,0 +1,2 @@
+id_dokumen,nomor_temuan,halaman_mulai,halaman_selesai,awal_judul,n_baris_judul,alasan
+A.4.010.KP_KIN_Sinkronisasi Sistem Informasi_Kemenko Pangan_2025,3.1,46,51,Sinkronisasi Sistem Informasi Pangan Belum Sepenuhnya Mendukung Penyusunan,3,"Temuan 3.1 tidak ada di temuan_mentah.csv (cek_cakupan_halaman: celah hal. 45-51 sebelum butir pertama). Nomor 3.1 disimpulkan dari daftar isi (judul tanpa nomor tercetak, diikuti 3.2)."

@@ -1,0 +1,66 @@
+# Kata kunci TI untuk MEMPRIORITASKAN urutan pelabelan (pedoman kerja proyek bag. 7). BUKAN dasar keputusan label.
+# Satu pola regex per baris (huruf kecil, dicocokkan dengan batas kata). "data" dan "akses" tunggal sengaja
+# tidak dipakai karena terlalu umum dalam LHP; hanya frasa.
+sistem informasi
+aplikasi
+basis data
+database
+pusat data
+data center
+server
+jaringan komputer
+jaringan lokal
+infrastruktur ti
+infrastruktur tik
+teknologi informasi
+\bti\b
+\btik\b
+spbe
+keamanan informasi
+keamanan siber
+siber
+hak akses
+manajemen akses
+user ?id
+password
+kata sandi
+backup
+\bdrc\b
+disaster recovery
+perangkat lunak
+perangkat keras
+software
+hardware
+interoperabilitas
+integrasi (?:data|sistem|aplikasi)
+kualitas data
+validasi data
+tata kelola data
+data pribadi
+sistem elektronik
+\bonline\b
+\bdaring\b
+website
+\bportal\b
+\bapi\b
+cloud
+enkripsi
+log aktivitas
+audit trail
+smki
+iso 27001
+helpdesk
+service level agreement
+\bsla\b
+pengembangan sistem
+change management
+dashboard
+dasbor
+\berp\b
+csirt
+malware
+firewall
+kerentanan
+vulnerability
+\bbssn\b
+digital
